@@ -567,3 +567,34 @@ body {
     max-width: 340px;
   }
 }
+/* =========================================
+   SMOOTH PAGE / SECTION REVEAL ANIMATION
+   ========================================= */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(38px) scale(0.985);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Navbar click par fresh reveal pop effect */
+.reveal-section.is-clicked {
+  animation: pageRevealPop 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes pageRevealPop {
+  0% {
+    opacity: 0;
+    transform: translateY(34px) scale(0.975);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

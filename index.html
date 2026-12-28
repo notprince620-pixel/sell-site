@@ -288,6 +288,39 @@
       <p>© 2026 ZARA.ai. All rights reserved.</p>
     </div>
   </footer>
+<!-- Smooth Section Reveal Script -->
+  <script>
+    const sections = document.querySelectorAll('.section');
 
+    // Har section par reveal class lagao
+    sections.forEach(sec => sec.classList.add('reveal-section'));
+
+    // Scroll karte waqt smooth reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0.14 });
+
+    sections.forEach(sec => observer.observe(sec));
+
+    // Navbar link (jaise Pricing) click karte hi screen par dubara reveal ho
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', () => {
+        const targetId = link.getAttribute('href');
+        if (targetId && targetId.length > 1) {
+          const target = document.querySelector(targetId);
+          if (target && target.classList.contains('reveal-section')) {
+            target.classList.add('is-visible');
+            target.classList.remove('is-clicked');
+            void target.offsetWidth; // Animation restart trick
+            target.classList.add('is-clicked');
+          }
+        }
+      });
+    });
+  </script>
 </body>
 </html>
