@@ -3,79 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ZARA.ai — Meet ZARA, The AI Character That Lives in Your PC</title>
+  <title>ZARA.ai</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Background HUD Grid -->
-  <div class="hud-grid"></div>
+  <!-- Subtle Starry Space Background -->
+  <div class="starfield"></div>
 
-  <!-- NAVIGATION BAR -->
-  <header class="navbar">
-    <div class="container nav-content">
-      <a href="#" class="logo">ZARA<span>.ai</span></a>
+  <!-- FLOATING PILL NAVIGATION BAR -->
+  <header class="navbar-wrap">
+    <div class="navbar-pill">
+      <a href="#" class="brand">
+        <img src="logo.jpeg" alt="ZARA.ai" class="brand-icon">
+        <span>ZARA AI</span>
+      </a>
 
       <nav class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#use-cases">Use Cases</a>
-        <a href="#remote">Remote</a>
+        <a href="#home">Home</a>
+        <a href="#features">About</a>
         <a href="#pricing">Pricing</a>
+        <a href="#remote">Remote</a>
         <a href="#faq">FAQ</a>
+        <a href="mailto:princecaptainold@gmail.com">Contact</a>
       </nav>
 
-      <!-- EDIT: Replace YOUR_10_DIGIT_NUMBER below (keep the 91 at the start) -->
-      <a href="https://wa.me/916207122832?text=Hi%20I%20want%20to%20buy%20the%20ZARA.ai%20Lifetime%20License%20(%2439)" target="_blank" class="btn btn-primary btn-sm">Get ZARA — $39</a>
+      <div class="nav-right">
+        <a href="#pricing" class="nav-signin">Plans</a>
+        <!-- EDIT: Replace YOUR_10_DIGIT_NUMBER below (keep 91 at the start) -->
+        <a href="https://wa.me/916207122832?text=Hi%20I%20want%20to%20buy%20the%20ZARA.ai%20Lifetime%20License%20(%2439)" target="_blank" class="pill-btn pill-btn-sm">
+          Get Started &rarr;
+        </a>
+      </div>
     </div>
   </header>
 
   <!-- HERO SECTION -->
-  <section class="hero">
+  <section id="home" class="hero">
     <div class="container hero-grid">
       <div class="hero-text">
-        <div class="badge">● ZARA ONLINE · GEN 3 EDITION</div>
-        <h1>Meet <span>ZARA</span>. The AI Character That Lives in Your PC.</h1>
+        <h1>
+          It's an<br>
+          emotional <span class="text-cyan">character</span><br>
+          that lives inside<br>
+          <span class="text-muted">the system.</span>
+        </h1>
+
         <p class="hero-sub">
-          ZARA talks naturally, remembers you, and helps around your desktop — turning your Windows setup into a living sci-fi interface.
+          ZARA talks. It remembers you. It helps around your PC.
         </p>
 
-        <div class="hero-actions">
-          <!-- EDIT: Replace # with your actual download or buy link -->
-          <a href="#pricing" class="btn btn-primary">Download ZARA for Windows</a>
-          <a href="#features" class="btn btn-outline">Explore System Core</a>
+        <div class="hero-cta">
+          <!-- EDIT: Replace YOUR_10_DIGIT_NUMBER below (keep 91 at the start) -->
+          <a href="https://wa.me/916207122832?text=Hi%20I%20want%20to%20buy%20the%20ZARA.ai%20Lifetime%20License%20(%2439)" target="_blank" class="pill-btn pill-btn-lg">
+            <span>Download for Windows</span>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </a>
         </div>
 
-        <p class="hero-note">Windows 10 & 11 · Free installer · Paid license required to activate</p>
+        <p class="hero-note">Free to download. A paid plan is required to use it.</p>
       </div>
 
-      <!-- Pure CSS Sci-Fi Hologram -->
+      <!-- Borderless Floating Video Hologram -->
       <div class="hero-visual">
-        <div class="holo-stage">
-          <!-- Floating Hologram Core -->
-          <!-- Custom Video Hologram -->
-          <div class="holo-figure">
-            <video src="hologram.mp4" class="custom-holo-media" autoplay loop muted playsinline></video>
-            <div class="holo-scanline"></div>
-          </div>
-
-          <!-- Upward Light Beam -->
-          <div class="holo-beam"></div>
-
-          <!-- Projector Base -->
-          <div class="holo-base">
-            <div class="holo-base-ring"></div>
-          </div>
+        <div class="holo-aura"></div>
+        <div class="holo-wrapper">
+          <video src="hologram.mp4" class="holo-video" autoplay loop muted playsinline></video>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FOUR CORE CIRCUITS (FEATURES) -->
+  <!-- FEATURES SECTION -->
   <section id="features" class="section">
     <div class="container">
       <div class="section-header">
         <span class="eyebrow">SYSTEM CORE</span>
-        <h2>Four Circuits. One Living Presence.</h2>
+        <h2>Four circuits. One living presence.</h2>
         <p>ZARA is built to feel like talking to someone — not typing into another dull chat box.</p>
       </div>
 
@@ -89,94 +101,94 @@
         <div class="card">
           <div class="card-num">02</div>
           <h3>Real Memory</h3>
-          <p>ZARA remembers your name, projects, preferences, and goals — plus curates daily picks tailored to you.</p>
+          <p>ZARA remembers your name, projects, preferences, and goals — adapting to you every day.</p>
         </div>
 
         <div class="card">
           <div class="card-num">03</div>
           <h3>Everyday PC Skills</h3>
-          <p>Open apps, launch games, play music, find files, or check RAM and battery health using simple voice commands.</p>
+          <p>Open apps, launch games, play music, find files, or check system stats with simple voice commands.</p>
         </div>
 
         <div class="card">
           <div class="card-num">04</div>
           <h3>Custom Character</h3>
-          <p>Use ZARA as an assistant, a mentor, or a best friend — or customize the personality and voice to match your style.</p>
+          <p>Use ZARA as an assistant, a mentor, or a companion — customized to match your vibe and voice.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- USE CASES SECTION -->
-  <section id="use-cases" class="section section-alt">
+  <section id="use-cases" class="section">
     <div class="container">
       <div class="section-header">
         <span class="eyebrow">BUILT FOR YOUR DESK</span>
-        <h2>One AI. Four Setups.</h2>
-        <p>Every use case is unlocked on the same ZARA.ai license — nothing locked behind higher tiers.</p>
+        <h2>One AI. Four setups.</h2>
+        <p>Every feature is unlocked on the same ZARA.ai license — nothing hidden behind higher tiers.</p>
       </div>
 
       <div class="grid-2">
-        <div class="card card-glow">
+        <div class="card">
           <h3>For Gamers</h3>
-          <p>Launch games and music by voice between matches, check system performance out loud, and turn your battlestation into a movie-grade HUD.</p>
+          <p>Launch games and music by voice between matches, check system performance out loud, and upgrade your setup.</p>
         </div>
 
-        <div class="card card-glow">
+        <div class="card">
           <h3>For Creators</h3>
-          <p>Bounce video ideas around with ZARA while editing, handle quick desktop tasks hands-free, and add a futuristic centerpiece to your B-roll.</p>
+          <p>Brainstorm ideas with ZARA while editing, handle desktop tasks hands-free, and keep your workflow moving.</p>
         </div>
 
-        <div class="card card-glow">
+        <div class="card">
           <h3>For Streamers</h3>
-          <p>Give your stream a responsive sci-fi co-host that talks back, triggers apps or tracks on cue, and creates clip-worthy moments.</p>
+          <p>Give your stream a responsive sci-fi co-host that talks back, triggers apps on cue, and creates memorable moments.</p>
         </div>
 
-        <div class="card card-glow">
+        <div class="card">
           <h3>For Developers</h3>
-          <p>Plug in your own AI provider API keys, keep full control over usage costs, and customize how ZARA listens and responds.</p>
+          <p>Connect your own AI provider API keys, keep full control over usage costs, and customize how ZARA responds.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- REMOTE / HOW IT WORKS SECTION -->
+  <!-- REMOTE ACCESS SECTION -->
   <section id="remote" class="section">
     <div class="container">
       <div class="section-header">
         <span class="eyebrow">REMOTE ACCESS</span>
-        <h2>Take ZARA Anywhere</h2>
-        <p>Step away from your desk and keep talking to ZARA straight from your phone.</p>
+        <h2>Take ZARA anywhere.</h2>
+        <p>Step away from your desk and keep the conversation going straight from your phone.</p>
       </div>
 
       <div class="grid-3">
-        <div class="step-card">
-          <span class="step-badge">STEP 01</span>
+        <div class="card">
+          <span class="card-num">STEP 01</span>
           <h3>Install on Windows</h3>
-          <p>Download the ZARA desktop installer on your Windows 10 or 11 PC and sign in to your account.</p>
+          <p>Download the ZARA desktop app on your Windows 10 or 11 PC and sign in to your account.</p>
         </div>
 
-        <div class="step-card">
-          <span class="step-badge">STEP 02</span>
+        <div class="card">
+          <span class="card-num">STEP 02</span>
           <h3>Scan the QR Code</h3>
           <p>Open Settings inside the desktop app and pair your phone using the instant QR link.</p>
         </div>
 
-        <div class="step-card">
-          <span class="step-badge">STEP 03</span>
-          <h3>Talk On the Go</h3>
-          <p>Pop in your earbuds and call ZARA in the same voice while your PC stays online.</p>
+        <div class="card">
+          <span class="card-num">STEP 03</span>
+          <h3>Talk on the Go</h3>
+          <p>Put in your earbuds and talk to ZARA in the same voice while your PC stays online.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- PRICING SECTION -->
-  <section id="pricing" class="section section-alt">
+  <section id="pricing" class="section">
     <div class="container">
       <div class="section-header">
         <span class="eyebrow">SIMPLE PRICING</span>
-        <h2>Own ZARA For Life.</h2>
+        <h2>Own ZARA for life.</h2>
         <p>Pay once for the software. Run it on your own API keys, or add Cloud hosting anytime.</p>
       </div>
 
@@ -185,27 +197,29 @@
         <div class="pricing-card featured">
           <div class="plan-tag">MOST POPULAR</div>
           <h3>Lifetime License</h3>
-          <div class="price">$39 <span>/ one-time</span></div>
-          <p class="plan-desc">No renewals. Own ZARA Generation 3 forever on up to 3 Windows PCs.</p>
+          <div class="price">$9 <span>/ one-time</span></div>
+          <p class="plan-desc">No renewals. Own ZARA forever on up to 3 Windows PCs.</p>
 
           <ul class="feature-list">
             <li>All future Gen 3 software updates included</li>
             <li>Use on up to 3 Windows PCs</li>
             <li>Month 1 of Cloud Plan included free</li>
-            <li>Use your own API keys with zero limits from us</li>
-            <li>VIP community access & direct support</li>
+            <li>Use your own API keys with zero limits</li>
+            <li>Direct VIP support on WhatsApp & email</li>
           </ul>
 
-          <!-- EDIT: Replace YOUR_10_DIGIT_NUMBER below (keep the 91 at the start) -->
-          <a href="https://wa.me/916207122832?text=Hi%20I%20want%20to%20buy%20the%20ZARA.ai%20Lifetime%20License%20(%2439)" target="_blank" class="btn btn-primary btn-full">Buy Lifetime License — $39</a>
+          <!-- EDIT: Replace YOUR_10_DIGIT_NUMBER below (keep 91 at the start) -->
+          <a href="https://wa.me/916207122832?text=Hi%20I%20want%20to%20buy%20the%20ZARA.ai%20Lifetime%20License%20(%2439)" target="_blank" class="pill-btn pill-btn-full">
+            Get Lifetime — $9 &rarr;
+          </a>
         </div>
 
         <!-- PLAN 2: CLOUD ADD-ON -->
         <div class="pricing-card">
-          <div class="plan-tag secondary">OPTIONAL ADD-ON</div>
+          <div class="plan-tag muted-tag">OPTIONAL ADD-ON</div>
           <h3>Cloud Plan</h3>
-          <div class="price">$9 <span>/ month</span></div>
-          <p class="plan-desc">Prefer not to manage API keys? We run ZARA's AI engine for you on our servers.</p>
+          <div class="price">$3 <span>/ month</span></div>
+          <p class="plan-desc">Prefer not to manage API keys? We run ZARA's AI engine for you.</p>
 
           <ul class="feature-list">
             <li>Zero API setup — works out of the box</li>
@@ -215,8 +229,10 @@
             <li>Cancel anytime — keep your Lifetime app</li>
           </ul>
 
-          <!-- EDIT: Replace YOUR_10_DIGIT_NUMBER below (keep the 91 at the start) -->
-          <a href="https://wa.me/916207122832?text=Hi%20I%20want%20to%20subscribe%20to%20the%20ZARA.ai%20Cloud%20Plan%20(%249%2Fmonth)" target="_blank" class="btn btn-outline btn-full">Add Cloud Plan — $9/mo</a>
+          <!-- EDIT: Replace YOUR_10_DIGIT_NUMBER below (keep 91 at the start) -->
+          <a href="https://wa.me/916207122832?text=Hi%20I%20want%20to%20subscribe%20to%20the%20ZARA.ai%20Cloud%20Plan%20(%249%2Fmonth)" target="_blank" class="pill-btn pill-btn-outline pill-btn-full">
+            Add Cloud Plan — $3/mo
+          </a>
         </div>
       </div>
     </div>
@@ -227,7 +243,7 @@
     <div class="container faq-container">
       <div class="section-header">
         <span class="eyebrow">FAQ</span>
-        <h2>Common Questions</h2>
+        <h2>Common questions.</h2>
       </div>
 
       <details class="faq-item" open>
@@ -237,17 +253,17 @@
 
       <details class="faq-item">
         <summary>Do I need my own AI API keys?</summary>
-        <p>Your first month of Cloud access is included with the $39 Lifetime license. After that, you can connect your own API keys or subscribe to the optional $9/month Cloud Plan.</p>
+        <p>Your first month of Cloud access is included with the $3 Lifetime license. After that, you can connect your own API keys or subscribe to the optional $3/month Cloud Plan.</p>
       </details>
 
       <details class="faq-item">
         <summary>How is the license delivered after payment?</summary>
-        <p>Everything is digital. Once your payment is confirmed, your ZARA.ai license is activated directly on your account email so you can sign in immediately.</p>
+        <p>Everything is digital. Once your payment is confirmed, your ZARA.ai license is activated directly on your email so you can sign in immediately.</p>
       </details>
 
       <details class="faq-item">
         <summary>How can I contact support?</summary>
-        <p>Reach out anytime via email at <a href="mailto:princecaptainold@gmail.com" style="color: var(--accent);">princecaptainold@gmail.com</a>.</p>
+        <p>Reach out anytime via email at <a href="mailto:princecaptainold@gmail.com" class="inline-link">princecaptainold@gmail.com</a>.</p>
       </details>
     </div>
   </section>
@@ -255,16 +271,16 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-content">
-      <div>
-        <a href="#" class="logo">ZARA<span>.ai</span></a>
-        <p class="footer-desc">Futuristic desktop AI companion experience. Built for Windows.</p>
+      <div class="brand">
+        <img src="logo.jpeg" alt="ZARA.ai" class="brand-icon">
+        <span>ZARA AI</span>
       </div>
 
       <div class="footer-links">
-        <a href="#features">Features</a>
+        <a href="#features">About</a>
         <a href="#pricing">Pricing</a>
-        <a href="mailto:princecaptainold@gmail.com">Contact Support</a>
-        <a href="#">Terms & Refunds</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:princecaptainold@gmail.com">Contact</a>
       </div>
     </div>
 
