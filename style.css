@@ -558,3 +558,163 @@ body {
     justify-content: center;
   }
 }
+/* =========================================
+   SCI-FI HOLOGRAM EFFECT
+   ========================================= */
+.holo-stage {
+  position: relative;
+  width: 300px;
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  perspective: 800px;
+}
+
+/* Hovering hologram body */
+.holo-figure {
+  position: relative;
+  width: 210px;
+  height: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 36px;
+  animation: holoFloat 3.6s ease-in-out infinite;
+  z-index: 2;
+}
+
+.holo-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent);
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.35), inset 0 0 14px rgba(0, 229, 255, 0.2);
+}
+
+.holo-ring-1 {
+  width: 210px;
+  height: 210px;
+  border-style: dashed;
+  animation: spin 12s linear infinite;
+}
+
+.holo-ring-2 {
+  width: 165px;
+  height: 165px;
+  border-top-color: transparent;
+  border-bottom-color: transparent;
+  animation: spinReverse 7s linear infinite;
+}
+
+.holo-orb {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.5), rgba(0, 229, 255, 0.08) 70%, transparent);
+  border: 1px solid rgba(0, 229, 255, 0.85);
+  box-shadow: 0 0 40px rgba(0, 229, 255, 0.55), inset 0 0 24px rgba(0, 229, 255, 0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Consolas, monospace;
+  overflow: hidden;
+  animation: holoFlicker 4s infinite;
+}
+
+.holo-orb span {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: #e0fbff;
+  text-shadow: 0 0 12px var(--accent);
+}
+
+.holo-orb small {
+  font-size: 0.62rem;
+  letter-spacing: 2.5px;
+  color: var(--accent);
+  margin-top: 4px;
+}
+
+/* Moving hologram scanline */
+.holo-scanline {
+  position: absolute;
+  width: 180px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  box-shadow: 0 0 16px var(--accent);
+  opacity: 0.75;
+  animation: scanMove 2.8s linear infinite;
+  pointer-events: none;
+}
+
+/* Upward projection beam */
+.holo-beam {
+  position: absolute;
+  bottom: 26px;
+  width: 240px;
+  height: 220px;
+  background: linear-gradient(to top, rgba(0, 229, 255, 0.28), rgba(0, 229, 255, 0.04) 65%, transparent);
+  clip-path: polygon(22% 100%, 78% 100%, 100% 0%, 0% 0%);
+  filter: blur(2px);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* 3D projector base */
+.holo-base {
+  position: relative;
+  width: 170px;
+  height: 34px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0, 229, 255, 0.65), rgba(0, 229, 255, 0.12) 60%, #071322 100%);
+  border: 1px solid var(--accent);
+  box-shadow: 0 0 30px rgba(0, 229, 255, 0.55), 0 12px 28px rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+
+.holo-base-ring {
+  width: 110px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 0 14px var(--accent);
+}
+
+/* Hologram animations */
+@keyframes holoFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-14px); }
+}
+
+@keyframes scanMove {
+  0% { top: 20px; opacity: 0; }
+  15% { opacity: 0.8; }
+  85% { opacity: 0.8; }
+  100% { top: 190px; opacity: 0; }
+}
+
+@keyframes holoFlicker {
+  0%, 92%, 100% { opacity: 1; }
+  94% { opacity: 0.72; }
+  96% { opacity: 0.95; }
+  98% { opacity: 0.65; }
+}
+/* CUSTOM HOLOGRAM VIDEO */
+.custom-holo-media {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 16px;
+  opacity: 0.92;
+  /* Black background ko transparent bana dega */
+  mix-blend-mode: screen;
+  filter: drop-shadow(0 0 18px var(--accent)) contrast(1.15);
+  animation: holoFlicker 4.5s infinite;
+  pointer-events: none;
+}
